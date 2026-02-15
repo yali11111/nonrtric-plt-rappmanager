@@ -1,1 +1,23 @@
 
+rapp-smo-lab/
+├── rApp/
+│   ├── pom.xml
+│   └── src/main/java/org/example/rapp/
+│       ├── RAppApplication.java
+│       ├── kafka/
+│       │   ├── SliceEventConsumer.java
+│       │   └── SliceCommandProducer.java
+│       ├── slices/
+│       │   ├── SliceManager.java
+│       │   ├── SliceType.java
+│       │   └── SliceSla.java
+│       └── metrics/
+│           └── MetricsCollector.java
+├── ac-model/
+│   └── ac-urllc-embb.yaml
+├── deploy/
+│   ├── Dockerfile
+│   └── k8s/
+│       ├── rApp-deployment.yaml
+│       └── rApp-service.yaml
+└── README.md
